@@ -13,7 +13,7 @@ This instructions will compile BLASFEO using MSVC compiler.
 4. Run `cmake -G"Visual Studio 15 2017 Win64" -DBUILD_SHARED_LIBS=OFF -DTARGET=GENERIC -DBLASFEO_TESTING=OFF -DBLASFEO_BENCHMARKS=OFF -DBLASFEO_EXAMPLES=OFF ..`. Wait for the build process to finish.
 5. Run `cmake --build . --config Release`. Wait for the compilation to end. Once ended the `BLASFEO` library will be available at `<BLASFEOFolder>\Build\Release`.
 
-The above will create a static library which is compiled against the Threaded Dynamic Library flavor of Microsoft Visual C Run Time Library (Known as `\MD` in MSVC).
+The above will create a static library which is compiled against the Threaded Dynamic Library flavor of Microsoft Visual C Run Time Library (Known as `\MD` in MSVC). In order to use the Static Run Time Library one could use `-DCMAKE_C_FLAGS_RELEASE="${CMAKE_C_FLAGS_RELEASE} /MT"`.
 
 In order to create Dynamic Library one should set `-DBUILD_SHARED_LIBS=ON`.
 The above doesn't compile the Examples, Benchmarks and Testing as they require `libm` which isn't available in MSVC.
