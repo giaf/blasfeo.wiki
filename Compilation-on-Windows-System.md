@@ -36,3 +36,15 @@ In case one installed Clang-CL with the Visual Studio Plug In then one could use
 ![MSVC Platform Toolset](https://i.imgur.com/3pIwE16.png)
 
 Then it is just as in the section about `MSVC`.
+
+## Compilation with MinGW64
+
+This section shows how to compile using `MinGW64`. The distribution used [by me](https://github.com/RoyiAvital) was [MinGW Distro - nuwen.net](https://nuwen.net/mingw.html).
+
+1. Open Command Line Terminal (CMD).
+2. Verify that `CMAKE`, and `MinGW64` are on the path (`echo %PATH%`).
+3. Go to `<BLASFEOFolder>` and create a folder called `Build` and enter it.
+4. Run `cmake -G"MinGW Makefiles" -DCMAKE_C_COMPILER=clang-cl -DBUILD_SHARED_LIBS=OFF -DTARGET=X64_AUTOMATIC -DBLASFEO_TESTING=OFF -DBLASFEO_BENCHMARKS=OFF -DBLASFEO_EXAMPLES=OFF -DCMAKE_BUILD_TYPE=Release ..`. Wait for the build process to finish.
+5. Run `cmake --build . --config Release`. Wait for the compilation to end. Once ended the `BLASFEO` library will be available at `<BLASFEOFolder>\Build`.
+
+Since `MinGW64` has access to `glibc` one could turn on the tests, benchmarks etc... as needed.
