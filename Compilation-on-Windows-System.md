@@ -33,7 +33,8 @@ This instructions will compile BLASFEO using [Clang-CL Compiler](https://release
 
 In case one installed Clang-CL with the Visual Studio Plug In then one could use `cmake -G"Visual Studio 15 2017 Win64" -T"<LLVM>" -DBUILD_SHARED_LIBS=OFF -DTARGET=GENERIC -DBLASFEO_TESTING=OFF -DBLASFEO_BENCHMARKS=OFF -DBLASFEO_EXAMPLES=OFF ..` where `<LLVM>` is what's under the `Platform Toolset` option under MSVC:
 
-[![MSVC Platform Toolset](https://i.imgur.com/dV73TTa.png)](https://i.imgur.com/dV73TTa.png)
+<!-- [![MSVC Platform Toolset](https://i.imgur.com/dV73TTa.png)](https://i.imgur.com/dV73TTa.png) -->
+[![MSVC Platform Toolset](https://github.com/zufuliu/llvm-utils/blob/master/images/VS2017.png?raw=true)](https://github.com/zufuliu/llvm-utils/blob/master/images/VS2017.png?raw=true)]
 
 Then it is just as in the section about `MSVC`.
 
